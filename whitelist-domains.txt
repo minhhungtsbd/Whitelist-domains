@@ -1,0 +1,345 @@
+# Whitelist Domains for V2Ray Proxy Manager
+# Danh sách domains được phép bypass ad blocking
+# Format: một domain mỗi dòng, comment bắt đầu bằng #
+# Last updated: 2025-12-25
+
+# =============================================================================
+# GOOGLE SERVICES - Dịch vụ Google cần thiết
+# =============================================================================
+google.com
+youtube.com
+gmail.com
+maps.google.com
+drive.google.com
+docs.google.com
+sheets.google.com
+slides.google.com
+translate.google.com
+photos.google.com
+play.google.com
+accounts.google.com
+myaccount.google.com
+support.google.com
+developers.google.com
+console.cloud.google.com
+firebase.google.com
+analytics.google.com
+tagmanager.google.com
+fonts.google.com
+fonts.googleapis.com
+ajax.googleapis.com
+
+# =============================================================================
+# SOCIAL MEDIA - Mạng xã hội
+# =============================================================================
+facebook.com
+instagram.com
+twitter.com
+x.com
+linkedin.com
+tiktok.com
+snapchat.com
+pinterest.com
+reddit.com
+discord.com
+telegram.org
+whatsapp.com
+messenger.com
+
+# =============================================================================
+# E-COMMERCE VIETNAM - Thương mại điện tử Việt Nam
+# =============================================================================
+shopee.vn
+lazada.vn
+tiki.vn
+sendo.vn
+thegioididong.com
+fptshop.com.vn
+cellphones.com.vn
+dienmayxanh.com
+bachhoaxanh.com
+vnpay.vn
+momo.vn
+zalopay.vn
+
+# =============================================================================
+# E-COMMERCE GLOBAL - Thương mại điện tử quốc tế
+# =============================================================================
+amazon.com
+ebay.com
+aliexpress.com
+alibaba.com
+etsy.com
+walmart.com
+target.com
+bestbuy.com
+newegg.com
+
+# =============================================================================
+# BANKING VIETNAM - Ngân hàng Việt Nam
+# =============================================================================
+vietcombank.com.vn
+techcombank.com.vn
+mbbank.com.vn
+acb.com.vn
+bidv.com.vn
+vietinbank.vn
+agribank.com.vn
+sacombank.com.vn
+tpbank.com.vn
+vpbank.com.vn
+hdbank.com.vn
+ocb.com.vn
+shb.com.vn
+eximbank.com.vn
+namabank.com.vn
+
+# =============================================================================
+# NEWS & MEDIA VIETNAM - Báo chí truyền thông Việt Nam
+# =============================================================================
+vnexpress.net
+tuoitre.vn
+thanhnien.vn
+dantri.com.vn
+vietnamnet.vn
+baomoi.com
+kenh14.vn
+zing.vn
+24h.com.vn
+vtv.vn
+vov.vn
+tienphong.vn
+laodong.vn
+nguoiduatin.vn
+cafef.vn
+cafebiz.vn
+
+# =============================================================================
+# EDUCATION - Giáo dục
+# =============================================================================
+coursera.org
+udemy.com
+edx.org
+khanacademy.org
+duolingo.com
+quizlet.com
+wikipedia.org
+scholar.google.com
+researchgate.net
+arxiv.org
+jstor.org
+pubmed.ncbi.nlm.nih.gov
+
+# =============================================================================
+# DEVELOPMENT TOOLS - Công cụ phát triển
+# =============================================================================
+github.com
+gitlab.com
+bitbucket.org
+stackoverflow.com
+stackexchange.com
+npmjs.com
+pypi.org
+packagist.org
+nuget.org
+maven.apache.org
+docker.com
+dockerhub.com
+kubernetes.io
+jenkins.io
+travis-ci.org
+circleci.com
+heroku.com
+netlify.com
+vercel.com
+aws.amazon.com
+azure.microsoft.com
+cloud.google.com
+digitalocean.com
+linode.com
+vultr.com
+
+# =============================================================================
+# PRODUCTIVITY TOOLS - Công cụ năng suất
+# =============================================================================
+office.com
+outlook.com
+onedrive.com
+sharepoint.com
+teams.microsoft.com
+skype.com
+zoom.us
+meet.google.com
+slack.com
+notion.so
+trello.com
+asana.com
+monday.com
+airtable.com
+dropbox.com
+box.com
+evernote.com
+onenote.com
+
+# =============================================================================
+# STREAMING & ENTERTAINMENT - Giải trí
+# =============================================================================
+netflix.com
+spotify.com
+apple.com
+itunes.apple.com
+music.apple.com
+soundcloud.com
+twitch.tv
+vimeo.com
+dailymotion.com
+hulu.com
+disneyplus.com
+primevideo.com
+hbo.com
+crunchyroll.com
+
+# =============================================================================
+# CLOUD STORAGE - Lưu trữ đám mây
+# =============================================================================
+icloud.com
+mega.nz
+mediafire.com
+4shared.com
+rapidshare.com
+sendspace.com
+wetransfer.com
+filehosting.org
+
+# =============================================================================
+# PAYMENT SYSTEMS - Hệ thống thanh toán
+# =============================================================================
+paypal.com
+stripe.com
+square.com
+visa.com
+mastercard.com
+americanexpress.com
+discover.com
+
+# =============================================================================
+# GOVERNMENT VIETNAM - Chính phủ Việt Nam
+# =============================================================================
+gov.vn
+chinhphu.vn
+moit.gov.vn
+mic.gov.vn
+most.gov.vn
+moet.gov.vn
+moh.gov.vn
+mps.gov.vn
+mof.gov.vn
+molisa.gov.vn
+monre.gov.vn
+mard.gov.vn
+mod.gov.vn
+mofa.gov.vn
+moj.gov.vn
+mpi.gov.vn
+gso.gov.vn
+sbv.gov.vn
+
+# =============================================================================
+# UTILITIES - Tiện ích
+# =============================================================================
+speedtest.net
+fast.com
+whatismyipaddress.com
+ipinfo.io
+whois.net
+downforeveryoneorjustme.com
+isitdownrightnow.com
+pingdom.com
+gtmetrix.com
+pagespeed.web.dev
+
+# =============================================================================
+# CRYPTOCURRENCY - Tiền điện tử
+# =============================================================================
+coinbase.com
+binance.com
+kraken.com
+bitfinex.com
+huobi.com
+okex.com
+coinmarketcap.com
+coingecko.com
+blockchain.info
+etherscan.io
+
+# =============================================================================
+# TRAVEL - Du lịch
+# =============================================================================
+booking.com
+agoda.com
+expedia.com
+hotels.com
+airbnb.com
+tripadvisor.com
+kayak.com
+skyscanner.com
+momondo.com
+priceline.com
+
+# =============================================================================
+# FOOD DELIVERY VIETNAM - Giao đồ ăn Việt Nam
+# =============================================================================
+grab.com
+gojek.com
+now.vn
+foody.vn
+baemin.vn
+loship.vn
+
+# =============================================================================
+# ANTIVIRUS & SECURITY - Bảo mật
+# =============================================================================
+virustotal.com
+malwarebytes.com
+kaspersky.com
+norton.com
+mcafee.com
+avast.com
+avg.com
+bitdefender.com
+eset.com
+trendmicro.com
+
+# =============================================================================
+# CDN & INFRASTRUCTURE - Hạ tầng
+# =============================================================================
+cloudflare.com
+jsdelivr.net
+unpkg.com
+cdnjs.cloudflare.com
+maxcdn.bootstrapcdn.com
+code.jquery.com
+ajax.aspnetcdn.com
+stackpath.bootstrapcdn.com
+
+# =============================================================================
+# API SERVICES - Dịch vụ API
+# =============================================================================
+api.github.com
+api.twitter.com
+graph.facebook.com
+api.instagram.com
+api.linkedin.com
+api.youtube.com
+maps.googleapis.com
+translate.googleapis.com
+recaptcha.google.com
+www.google.com/recaptcha
+
+# =============================================================================
+# LƯỚI Ý: 
+# - Thêm domains mới vào cuối file hoặc section phù hợp
+# - Không thêm subdomain nếu đã có domain chính (vd: có google.com rồi thì không cần mail.google.com)
+# - Test kỹ trước khi commit để tránh block nhầm
+# - Domains phải là legitimate, không phải spam/malware
+# =============================================================================
